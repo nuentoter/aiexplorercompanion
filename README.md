@@ -4,6 +4,20 @@ Experimental ESP32 autonomous cognition, not a virtual pet or an LLM. The aim is
 portable instrument that observes itself and its surroundings, remembers evidence,
 chooses bounded experiments, and communicates what it actually learned.
 
+## Project direction and beta roadmap
+The owner has confirmed working firmware, BOOT navigation and persistent memory
+on physical hardware. Further environmental/radio validation remains pending.
+The goal for v1.0-beta.1 is independent, situated exploration and individuality,
+autonomous category formation and revision, GitHub-backed long-term memory,
+and reciprocal text dialogue with the owner through an offline Android BLE app.
+Two-way speech is a post-beta interface milestone.
+
+- [Foundational philosophy](docs/FOUNDATIONAL_PHILOSOPHY.md) — mandatory design principles.
+- [Distributed memory architecture](docs/EPOCH_01_DISTRIBUTED_MEMORY.md).
+- [Roadmap to beta](docs/ROADMAP_TO_BETA.md) — B0–B8 with acceptance and safety gates.
+
+These are planned features, not claims about this v0.2 firmware.
+
 ## Hardware
 Ideaspark ESP32 1.9-inch ST7789 (170x320, no touchscreen), CH340 serial. GPIO23 MOSI,
 18 SCLK, 15 CS, 2 DC, 4 reset, 32 backlight; GPIO0 BOOT button. These match the
